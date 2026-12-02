@@ -1,0 +1,23 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Laptop",
+      "price": "1000",
+      "category": "Electronics"
+    },
+    {
+      "id": "4",
+      "name": "Nike",
+      "price": "999",
+      "category": "Shoes"
+    },
+    {
+      "id": "5",
+      "name": "Pume-Premium",
+      "price": "999",
+      "category": "Shoes"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
