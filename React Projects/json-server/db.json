@@ -1,0 +1,11 @@
+{
+  "products": [
+    {
+      "name": "Watermelon",
+      "price": 80,
+      "category": "Fruits",
+      "id": "O183XTDYOlA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
